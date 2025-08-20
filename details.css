@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    background: linear-gradient(to bottom, #2E2EFF ,rgb(180, 178, 178));
+    background-size: cover;
+    min-height: 100vh;
+    font-family: "Roboto", sans-serif;
+}
+.header{
+    height: 60px;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 20px;
+    font-family: "Sansation", sans-serif;
+    color: rgb(230, 230, 230);
+    font-size: 1.5rem;
+}
+.movie-details{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    height: 100vh;
+}
+.movie-poster{
+    width: 50%;
+    height: 100%;
+    margin: 0 20px;
+    border-radius: 10px;
+}
+.movie-info{
+    width: 50%;
+    
+}
+.movie-title{
+    font-size: 2rem;
+    color: rgb(230, 230, 230);
+    margin-bottom: 20px;
+    font-family: "Sansation", sans-serif;
+}
+.movie-overview{
+    font-size: 1.2rem;
+    color: rgb(200, 200, 200);
+    margin-bottom: 20px;
+}
+p{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: rgb(230, 230, 230);
+    font-family: "Sansation", sans-serif;
+}
+.movie-release-date{
+    font-size: 1.2rem;
+    color: rgb(200, 200, 200);
+    margin-bottom: 20px;
+}

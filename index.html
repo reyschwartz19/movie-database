@@ -10,19 +10,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
     </head>
     <body>
-         <section class="header">
-            <h1>MovieBase</h1>
-         </section>
-
-         <section class="find">
-            <input type="text" id="search" placeholder="Search for a movie...">
-            <button id="searchButton">Search</button>
-         </section>
+         
+        <div class="bg-container">
+            <section class="header">
+                <h1>MovieBase</h1>
+             </section>
+             <section class="find">
+                <input type="text" id="search" placeholder="Search for a movie...">
+                <button id="searchButton">Search</button>
+             </section>
+        </div>
 
          <section class="movies">
             <div class="heading">
             <p class="popular">Popular Movies</p>
             <p class="results">Results</p>
+            </div>
+            <div class="loading">
+                <div class="loader"></div>
             </div>
             <div class="movie-list">
                 
